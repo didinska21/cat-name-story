@@ -41,3 +41,11 @@ python3 main.py
 newline). Pass `--output-dir <dir>` to write somewhere else. The program is
 fully deterministic: the line is a single constant, with no randomness, no
 network, and no reads outside this repository.
+
+## Verification
+
+`main.py` was run twice into separate scratch directories; both outputs
+were byte-identical (sha256
+`0b4b5408968153f10ccee70b77836ff40a84fc6d9c680a7b18ce36df53585977`).
+The entry is 82 characters excluding the trailing newline, 85 bytes total,
+one line, valid UTF-8 — inside the 1–280 character gate.

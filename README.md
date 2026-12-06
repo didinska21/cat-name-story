@@ -17,6 +17,20 @@ He was named for Harry "Chippy" McNish, the ship's carpenter, because he
 followed McNish everywhere — and the "Mrs" stuck even after the crew
 discovered the cat was male.
 
+## How it was chosen
+
+Eleven candidate lines were drafted and scored 1–10 on memorability,
+specificity (does the reason paint *this* cat), and instant landing — see
+[CANDIDATES.md](CANDIDATES.md) for the full table. The speculative drafts
+(Smudge, Speedbump, Pigeon, Bucket, Dave, Kevin, Thursday, Milk) scored
+well on punch but could not clear the truth bar: the brief asks for the
+*real* reason, and an invented anecdote is not one. Of the three documented
+stories, Mrs Chippy won: a devoted habit (following the carpenter), a
+particular human, and a naming mistake already hiding in the name — one
+stroke, one surprise, 82 characters. Room 8 was the closest alternative,
+just as specific but slower to land; Stubbs was immediate but a more
+predictable appearance-based name.
+
 ## How to run
 
 ```sh
